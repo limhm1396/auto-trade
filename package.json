@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/limhm1396/auto-trade/issues"
   },
-  "homepage": "https://github.com/limhm1396/auto-trade#readme"
+  "homepage": "https://github.com/limhm1396/auto-trade#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
 }
