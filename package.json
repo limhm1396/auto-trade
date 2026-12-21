@@ -13,12 +13,16 @@
   "keywords": [],
   "author": "",
   "license": "MIT",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/limhm1396/auto-trade/issues"
   },
   "homepage": "https://github.com/limhm1396/auto-trade#readme",
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "croner": "^11.2.0"
   }
 }
