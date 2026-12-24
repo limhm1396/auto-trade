@@ -8,7 +8,7 @@
       "esnext.collection",
       "esnext.temporal"
     ],
-    "module": "nodenext",
+    "module": "esnext",
     "types": [
       "node"
     ],
